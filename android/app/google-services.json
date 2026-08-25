@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1079118594383",
+    "project_id": "firestone-494af",
+    "storage_bucket": "firestone-494af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1079118594383:android:8a383e8ae14f18bcdb053a",
+        "android_client_info": {
+          "package_name": "com.firestone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3i1UymsS4BA6UKjaQo7b4IequH2hf_Ko"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
